@@ -4,16 +4,13 @@
 
 [Angular](https://angular.io/) cron widget built from the ground up using only [Bootstrap 4](https://getbootstrap.com/) CSS.
 
-Please check our [demo & documentation](https://ngcron.emptyui.com/) and the list of
-[issues](https://github.com/ua-cron/angular/issues) to see all the things we are working on. Feel free to make comments there.
+See the [GitHub issues](https://github.com/ua-cron/angular/issues) to follow development or report a problem.
 
 <p align="center">
-	<a href="https://ngcron.emptyui.com/">
-		<img
-			width="200"
-			src="https://res.cloudinary.com/dwkakr4wt/image/upload/v1661086526/cron/ngcron.png"
-			alt="ng-cron">
-	</a>
+	<img
+		width="200"
+		src="https://res.cloudinary.com/dwkakr4wt/image/upload/v1661086526/cron/ngcron.png"
+		alt="ng-cron">
 </p>
 
 <p align="center">
@@ -56,9 +53,10 @@ Add the cron component into yout template
 <quartz-cron></quartz-cron>
 ```
 
-## Usage & Demo
-Main source of API documentation and usage scenarios available here: https://ngcron.emptyui.com/.
+## Docs
 
+- [English documentation](https://github.com/ua-cron/angular/tree/main/docs/en)
+- [Ukrainian documentation](https://github.com/ua-cron/angular/tree/main/docs/ua)
 
 ## Compatibility
 The only two required dependencies are Angular and cron-core.
